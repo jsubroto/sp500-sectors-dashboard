@@ -1,0 +1,13 @@
+name: Deploy to Pages
+
+on:
+  push:
+    branches: [ main ]
+
+permissions:
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    uses: jsubroto/actions/.github/workflows/pages-deploy.yml@main
